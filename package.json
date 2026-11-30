@@ -1,7 +1,7 @@
 {
   "name": "catalogo_filmes",
   "version": "1.0.0",
-  "description": "Catálogo de filmes em cartaz utilizando HTML e CSD",
+  "description": "Projeto de catálogo de filmes em cartaz utilizando tabelas com HTML e CSS",
   "main": "index.html",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
