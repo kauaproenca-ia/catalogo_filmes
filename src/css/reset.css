@@ -3,3 +3,17 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+header{
+    
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
+    align-items: center;
+}
+
