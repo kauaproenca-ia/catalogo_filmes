@@ -5,7 +5,27 @@
 }
 
 header{
+    background-color: black;
+    display: grid;
+    padding: 3rem 1%;
+    word-spacing: 10%;
+    gap: 20px;
+}
+
+header h1{
+    text-align: center;
+    color: white;
+    font-size: 55px;
+    font-family: 'Cascadia Mono'
     
+}
+
+header p{
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    font-family: 'Bahnschrift SemiBold';
+    word-spacing: 15%;
 }
 
 table{
