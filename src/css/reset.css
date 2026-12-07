@@ -35,5 +35,20 @@ header p{
     background-color: #ffffff;
     box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
     align-items: center;
+    border-spacing: 15px;
+    table-layout: fixed
 }
 
+.tabela-catalogo__cabecalho {
+    font-size: 25px;
+    background-color: #6b48a7;
+    color: #000000;
+    font-weight: bold;
+    font-family: 'Bahnschrift SemiBold';
+    padding: 1.2rem 1%;
+}
+
+.tabela-catalogo__celula{
+    background-color: black;
+    color: white;
+}
