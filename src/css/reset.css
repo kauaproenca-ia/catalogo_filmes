@@ -28,7 +28,7 @@ header p{
     word-spacing: 15%;
 }
 
-table{
+.tabela-catalogo{
     width: 100%;
     border-collapse: collapse;
     overflow: hidden;
