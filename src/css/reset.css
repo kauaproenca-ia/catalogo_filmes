@@ -36,7 +36,8 @@ header p{
     box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
     align-items: center;
     border-spacing: 15px;
-    table-layout: fixed
+    table-layout: fixed;
+    border-collapse: collapse;
 }
 
 .tabela-catalogo__cabecalho {
@@ -46,6 +47,7 @@ header p{
     font-weight: bold;
     font-family: 'Bahnschrift SemiBold';
     padding: 1.2rem 1%;
+    border: 1px solid #7045a5;
 }
 
 .tabela-catalogo__celula{
@@ -55,6 +57,7 @@ header p{
     font-size: 13px;
     padding: 15px 20px;
     gap: 8px;
+    border: 1px solid #7045a5;
 }
 
 .titulo-lancamento{
